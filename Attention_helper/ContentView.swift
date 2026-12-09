@@ -3,7 +3,8 @@ import Playgrounds
 
 struct ContentView: View {
     var body: some View {
-        Text("Hello, world!")
+        Text("Hello!")
+        Text("This is an APP that may help you to saving your attention!")
             .padding()
     }
 }
